@@ -1,215 +1,92 @@
-<!DOCTYPE html>
-<html lang="es">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Portfolio Moisés Jiménez Albiach</title>
-    <link rel="stylesheet" href="../style.css" />
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
-      rel="stylesheet"
-      integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN"
-      crossorigin="anonymous"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css"
-    />
-    <link
-      rel="stylesheet"
-      href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css"
-    />
-  </head>
-
-  <body class="body">
-    <header>
-      <nav class="navbar navbar-expand-lg fixed-top">
-        <a class="navbar-brand" href="#"></a>
-
-        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        
-        <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
-          <ul class="navbar-nav mx-auto">
-            <li class="nav-item active">
-              <a class="nav-link" href="indexeng.html">Home<span class="sr-only">(current)</span></a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="serviceseng.html">Services</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="contactoeng.html">Contact</a>
-            </li>
-            <div class="lang-menu">
-              <div class="selected-lang">
-                <a class="toggleLenguage">EN</a>
-                <img class="bandera-mini" src="../imagenes/engbandera.png" alt="imagen de la bandera de españa"/>
-              </div>
-            </div>
-          </ul>
-        </div>
-      </nav>
-      <div class="jumbotron text-center">
-        <div class="intro">
-          <img src="../imagenes/mjdesgins.png" alt="logotivo marca personal" >
-          <h1>MOISÉS JIMÉNEZ ALBIACH</h1>
-          <p class="mb-4">Junior <span style="color:rgb(220, 187, 57)">Front-end</span> web developer</p>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Moisés Jiménez Albiach, Frontend Developer with 3 years of professional experience building web and mobile applications with Angular, TypeScript and UX-focused development.">
+  <meta name="theme-color" content="#f5f5f2">
+  <title>Moisés Jiménez | Frontend Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <script src="../portfolio.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="#home" aria-label="Moisés Jiménez, home">MJ<span>.</span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#experience">Experience</a><a href="#approach">Approach</a><a href="#technologies">Technologies</a><a href="#case-study">Technical case</a>
+    </nav>
+    <a class="language-switch" href="../index.html" lang="es">ES ↗</a>
+  </header>
+  <main>
+    <section class="hero section-wrap" id="home">
+      <p class="eyebrow"><span class="availability-dot"></span> FRONTEND DEVELOPER · VALENCIA, SPAIN</p>
+      <h1>I build digital experiences <span>that connect technology and people.</span></h1>
+      <div class="hero-bottom">
+        <p>I'm Moisés, a frontend developer with 3 years of professional experience building and evolving web and mobile applications in the private healthcare sector. I focus on useful interfaces, integrations and user experience.</p>
+        <div class="hero-links">
+          <a class="button button-dark" href="https://www.linkedin.com/in/mois%C3%A9s-jim%C3%A9nez-albiach-5414332a7/" target="_blank" rel="noreferrer">Connect on LinkedIn <span>↗</span></a>
+          <a class="text-link" href="https://github.com/mojial" target="_blank" rel="noreferrer">GitHub ↗</a>
         </div>
       </div>
-    </header>
-    <main>
+      <div class="hero-meta"><span>ANGULAR · TYPESCRIPT · UX</span><span>PROFESSIONAL EXPERIENCE / 3 YEARS</span></div>
+    </section>
 
-      <div class="container">
-    
-        <div class="row justify-content-center">
-          <div class="col-md-4">
-            <div class="card h-100 shadow" style="width: 20rem;">
-              <div class="inner">
-                <img
-                  class="card-img-top img-fluid"
-                  src="https://cdn-icons-png.flaticon.com/256/4661/4661320.png"
-                  alt="Imagen de la primera card de Sobre mí"
-                />
-              </div>
-              <div class="card">
-                <div class="card-body p-10 d-flex flex-column align-items-center">
-                  <h5 class="card-title">About me</h5>
-                  <p class="card-text">
-                    My professional goal is to specialize in web application development and contribute to the success of a prominent company in this field, leveraging my skills and knowledge. My focus is on creating robust and scalable solutions, utilizing the latest technologies.
-                    <p class="contenidoExpand">
-                      Following the best development practices, I also possess skills in interface design.
-                    </p>
-                  </p>
-                  <a class="btn btn-warning">Show more</a>
-                </div>
-              </div>
-            </div>
-          </div>
-          
-          <div class="col-md-4">
-            <div class="card h-100 shadow" style="width: 20rem;">
-              <div class="inner">
-                <img
-                  class="card-img-top img-fluid"
-                  src="https://triaformacion.com/wp-content/uploads/2021/04/icono-educacion.png"
-                  alt="Imagen de la segunda card de formación"
-                />
-              </div>
-              <div class="card">
-                <div class="card-body p-10 d-flex flex-column align-items-center">
-                  <h5 class="card-title">Education</h5>
-                  <p class="card-text">
-                    <ul>
-                    <li>Web Application Development</li>
-                    <li>Technician in Microcomputer Systems and Networks</li>
-                    <li>Modern Javascript</li>
-                    <li>Angular: From cero to expert</li>
-                    <li>Compulsory Secondary Education (ESO)</li>
-                    </ul>
-                    <p class="contenidoExpand">I currently do not hold any additional academic qualifications. I have upcoming courses in mind that I plan to add to this section and my CV.</p>
-                  </p>
-                  <a class="btn btn-warning">Show more</a>
-                </div>
-              </div>
-            </div>
-          </div>
-          
-          <div class="col-md-4">
-            <div class="card h-100 shadow" style="width: 20rem;">
-              <div class="inner">
-                <img
-                  class="card-img-top img-fluid"
-                  src="https://cdn-icons-png.flaticon.com/256/11466/11466320.png"
-                  alt="Imagen de la tercera Card de Habilidades y fortalezas"
-                />
-              </div>
-              <div class="card">
-                <div
-                  class="card-body p-10 d-flex flex-column align-items-center"
-                >
-                  <h5 class="card-title">Skills & Strengths</h5>
-                  <p class="card-text text-lg">
-                    <ul>
-                      <li>Hardware Maintenance</li>
-                      <li>Software Maintenance</li>
-                      <li>Front-End Development</li>
-                      <li>Back-End Development</li>
-                      <li>Web Application Deployment</li>
-                      <li>UX/UI Design and User Experience</li>
-                    </ul>
-                    <p class="contenidoExpand">
-                      All my skills are available on my CV. To learn more, don't hesitate to contact me.
-                    </p>
-                  </p>
-                  <a class="btn btn-warning">Show more</a>
-                </div>
-              </div>
-            </div>
-          </div>
+    <section class="section-wrap experience" id="experience">
+      <div class="section-heading"><div><p class="eyebrow">01 / PROFESSIONAL EXPERIENCE</p><h2>Digital products in a real-world environment<span>.</span></h2></div><p>Building and maintaining solutions used in the daily operations of a network of 51 clinics.</p></div>
+      <div class="experience-intro">
+        <div><p class="company-name">NEURAL <span>· Private healthcare</span></p><p class="role">Frontend Developer</p><p class="muted">Team development · Web and mobile apps · Product evolution</p></div>
+        <p class="experience-summary">Over the past three years, I have contributed to internal tools and applications for both patients and employees. My work spans interface development and feature delivery, third-party integrations, connections with corporate systems and ongoing application support.</p>
       </div>
-    
-        </main>
+      <div class="work-grid">
+        <article class="work-item"><span class="work-index">01</span><div><h3>Employee mobile applications</h3><p>Tools for therapists and office staff that simplify everyday workflows across the clinics, reduce reliance on desktop workstations and connect with the company's ERP.</p></div></article>
+        <article class="work-item"><span class="work-index">02</span><div><h3>Patient mobile application</h3><p>A digital experience for patients to follow treatment progress, learn about their care team and communicate with clinics and share feedback.</p></div></article>
+        <article class="work-item"><span class="work-index">03</span><div><h3>Consent and document-signing workflows</h3><p>Responsive web and mobile application for document and signature workflows, integrated with VIDsigner and an internal clinical signing system using tablets at reception desks.</p></div></article>
+        <article class="work-item"><span class="work-index">04</span><div><h3>Internal tools and ERP improvements</h3><p>A web app for the purchasing department to manage warehouse products and suppliers, alongside interface improvements and new views for the corporate ERP.</p></div></article>
+      </div>
+      <div class="experience-footer"><span>Also: application support, ticketing, issue resolution, maintenance and API integration.</span><span>Applications released on Google Play and the App Store.</span></div>
+    </section>
 
-  <footer>
-    <div class="footer-content">
-      <img
-        class="imagen-mini"
-        src="../imagenes/logoprova.png"
-        alt="logotipo personal para el footer"
-      />
-      <ul class="redes-sociales">
-        <li>
-          <a href="#"><i class="fa fa-instagram"></i></a>
-        </li>
-        <li>
-          <a href="#"><i class="fa fa-twitter"></i></a>
-        </li>
-        <li>
-          <a href="#"><i class="fa fa-google-plus"></i></a>
-        </li>
-        <li>
-          <a
-            href="https://www.linkedin.com/in/mois%C3%A9s-jim%C3%A9nez-albiach-5414332a7/"
-            ><i class="fa fa-linkedin-square"></i
-          ></a>
-        </li>
-        <li>
-          <a href="https://github.com/mojial"><i class="fa fa-github"></i></a>
-        </li>
-      </ul>
-    </div>
-    <ul class="informacion-contacto">
-      <li>
-        <i class="fas fa-phone"> </i>
-        <a>+34 666666666</a>
-      </li>
-      <li>
-        <i class="fas fa-envelope"> </i>
-        <a>moisesjimenezalbiach15@gmail.com</a>
-      </li>
-      <li>
-        <i class="fas fa-map"></i>
-        <a>Carrer del Rei En Jaume I, 2, 46470 Catarroja, Valencia</a>
-      </li>
-    </ul>
-    <iframe
-      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3082.954187370836!2d-0.41272689999999995!3d39.402542499999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd604e82a8672a35%3A0xed578f5f80fed685!2sFlorida%20Universitaria!5e0!3m2!1ses!2ses!4v1705509741448!5m2!1ses!2ses"
-      width="600"
-      height="250"
-      style="border: 0"
-      allowfullscreen=""
-      loading="lazy"
-      referrerpolicy="no-referrer-when-downgrade"
-    ></iframe>
-    <div class="footer-bottom">
-      <p>
-        Copyright © 2024 Inc. | Legal Information | Policy and Privacy |
-        Designed by <span>Moisés</span>
-      </p>
-    </div>
-  </footer>
-  <script src="changeToSpanish.js"></script>
-  <script src="../expand.js"></script>
+    <section class="section-wrap approach" id="approach">
+      <div class="section-heading"><div><p class="eyebrow">02 / MY APPROACH</p><h2>Frontend development with a product mindset<span>.</span></h2></div></div>
+      <div class="approach-grid">
+        <p class="approach-lead">It is not just about building an interface. It is about making it clear, consistent and useful for the people who use it.</p>
+        <div class="approach-copy"><p>I enjoy working close to real user and business needs. I focus on usability, visual consistency, maintainability and reliable integration with the services behind each application.</p><p>I am comfortable collaborating with a team, taking part in code reviews, organizing my work independently and delivering features end to end — from understanding requirements to fixing issues and improving the solution.</p></div>
+      </div>
+    </section>
+
+    <section class="section-wrap technologies" id="technologies">
+      <div class="section-heading"><div><p class="eyebrow">03 / TECH STACK</p><h2>Tools I work with<span>.</span></h2></div><p>Technologies used in my professional work. This is not a self-assessed proficiency ranking.</p></div>
+      <div class="stack-grid">
+        <div class="stack-group"><span>FRONTEND</span><div class="chips"><b>Angular</b><b>TypeScript</b><b>JavaScript</b><b>HTML</b><b>CSS</b><b>UX / UI</b></div></div>
+        <div class="stack-group"><span>BACKEND & DATA</span><div class="chips"><b>Node.js</b><b>PHP</b><b>Laravel</b><b>SQL</b><b>REST APIs</b></div></div>
+        <div class="stack-group"><span>WORKFLOW</span><div class="chips"><b>Git</b><b>GitHub</b><b>GitLab</b><b>Code Reviews</b><b>Automated Testing</b><b>AI-assisted development</b></div></div>
+      </div>
+    </section>
+
+    <section class="section-wrap case-study" id="case-study">
+      <div class="section-heading"><div><p class="eyebrow">04 / PERSONAL PROJECT</p><h2>Device Center<span>.</span></h2></div><span class="private-label">PRIVATE REPOSITORY</span></div>
+      <div class="case-grid">
+        <div class="case-visual" aria-label="Conceptual Device Center architecture diagram">
+          <div class="diagram-node">INTERFACES<span>CLI · Dashboard · Desktop</span></div><div class="diagram-line"></div>
+          <div class="diagram-node diagram-core">DEVICE CENTER<span>Orchestration · State · Logging</span></div><div class="diagram-line"></div>
+          <div class="diagram-node">DEVICE LAYER<span>Local management · ADB</span></div>
+        </div>
+        <div class="case-copy"><p class="eyebrow">AUTOMATION · PYTHON · ANDROID</p><h3>An engineering project to coordinate processes and devices.</h3><p>A personal project focused on centralizing Android device management from a local environment. It brings together command-line tools, management interfaces, data persistence and task automation.</p><p>I present it as an architecture and problem-solving case study. The repository, credentials, operational data and sensitive implementation details remain private.</p><span class="case-note">Conceptual technical case · Source code not public</span></div>
+      </div>
+    </section>
+
+    <section class="section-wrap education" id="education">
+      <div class="section-heading"><div><p class="eyebrow">05 / EDUCATION</p><h2>Continuous learning<span>.</span></h2></div></div>
+      <div class="education-list"><div><span>VOCATIONAL EDUCATION</span><p>Web Application Development (DAW)</p></div><div><span>VOCATIONAL EDUCATION</span><p>Networked Computer Systems Administration (ASIR)</p></div><div><span>ADDITIONAL TRAINING</span><p>Angular: From Zero to Expert · Modern JavaScript</p></div></div>
+    </section>
+
+    <section class="section-wrap interests">
+      <p class="eyebrow">BEYOND CODE</p><p>I am interested in applied AI, process automation, ecommerce as a product experience, technology, cars and fitness.</p>
+    </section>
+  </main>
+  <footer class="site-footer"><a class="wordmark" href="#home">MJ<span>.</span></a><p>Designed and built by Moisés Jiménez Albiach.</p><div><a href="https://www.linkedin.com/in/mois%C3%A9s-jim%C3%A9nez-albiach-5414332a7/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://github.com/mojial" target="_blank" rel="noreferrer">GitHub ↗</a></div></footer>
 </body>
 </html>
